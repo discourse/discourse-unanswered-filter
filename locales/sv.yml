@@ -5,3 +5,13 @@
 # https://translate.discourse.org/
 
 sv:
+  topic_answered_filter:
+    all: "alla"
+    unanswered: "obesvarade"
+    answered: "med svar"
+  unanswered:
+    title: "Obesvarade"
+    help: "ämnen utan svar"
+  theme_metadata:
+    settings:
+      limit_to_groups: Visa filtret bara för medlemmar i de här grupperna.
